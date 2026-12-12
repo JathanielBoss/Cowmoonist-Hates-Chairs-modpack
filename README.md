@@ -143,7 +143,6 @@ Jade, JEI, Xaero's Minimap and World Map, and Mouse Tweaks are included. Sodium,
 
 ## ℹ️ Notes
 
-- Vampirism: Raids & Patrols is an unofficial addon and isn't affiliated with the Vampirism team.
 - Some mods in this pack are in active development, so expect occasional bugs. Please report issues in the Issues tab.
 - This README was written with the help of generative AI.
 
