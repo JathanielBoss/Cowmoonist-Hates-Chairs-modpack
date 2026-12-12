@@ -1,6 +1,6 @@
 # Cowmoonist hates chairs
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 82 mods, 3 resource packs, 8 shaders
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 79 mods, 3 resource packs, 8 shaders
 
 ## Contents
 
@@ -38,8 +38,6 @@
 - [Distant Horizons SeedGen](https://modrinth.com/project/distant-horizons-seedgen) `0.9.1`
 - [e4mc](https://modrinth.com/project/e4mc) `6.2.3-neoforge`
 - [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
-- [Every Compat (Stone Zone)](https://modrinth.com/project/stone-zone) `1.21-2.11.23`
-- [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.64`
 - [EvilCraft](https://modrinth.com/project/evilcraft) `1.21.1-1.2.103`
 - [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
@@ -58,7 +56,6 @@
 - [Let it Walk!](https://www.curseforge.com/projects/1780503) `let_it_walk-1.0.0.jar`
 - [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
 - [MezzConfig](https://modrinth.com/project/mezzconfig) `0.7.1`
-- [Moonlight Lib](https://modrinth.com/project/moonlight) `1.21.1-3.9.5`
 - [Mouse Tweaks](https://modrinth.com/project/mouse-tweaks) `1.21-2.26.1-neoforge`
 - [Musket Mod](https://modrinth.com/project/musket-mod) `1.5.4`
 - [Neo Mantle](https://www.curseforge.com/projects/1809664) `NeoMantle-1.21.1-1.21.0-v1.28.jar`

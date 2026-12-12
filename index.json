@@ -66,7 +66,7 @@
     },
     {
       "path": "content/mods/create.json",
-      "sha1": "208571cffa3e1ab03e4df535633960aaf61f96a3"
+      "sha1": "7e6c6bbd2dfa792041a2a9efd7986e923c80fdf2"
     },
     {
       "path": "content/mods/createaddition.json",
@@ -113,16 +113,12 @@
       "sha1": "20ffd3185c9ce81f10a56f593bd6a2e29ec20540"
     },
     {
-      "path": "content/mods/every-compat.json",
-      "sha1": "b304264824b135e3c491873a8c1b751b79fc3b73"
-    },
-    {
       "path": "content/mods/evilcraft.json",
       "sha1": "bc75c7b56f20353603e3b397fb142080237165a8"
     },
     {
       "path": "content/mods/farmers-delight.json",
-      "sha1": "b80be2b581c0f5e152f3f21b95cec2096a3ff697"
+      "sha1": "4c0b915a62da172697466fe480f9d6ac34433ed7"
     },
     {
       "path": "content/mods/ferrite-core.json",
@@ -193,10 +189,6 @@
       "sha1": "4c21d95ad868220d49d18a5ec189ddf05118a880"
     },
     {
-      "path": "content/mods/moonlight.json",
-      "sha1": "1c462f8495aa2ad35f4677ad96ed15df728bf4b1"
-    },
-    {
       "path": "content/mods/mouse-tweaks.json",
       "sha1": "1201c142a198ec9c476e24fce31b03f84e301806"
     },
@@ -259,10 +251,6 @@
     {
       "path": "content/mods/sophisticated-core.json",
       "sha1": "5f47dcddfe70d01afa4d2d8545577f8b153cd9a0"
-    },
-    {
-      "path": "content/mods/stone-zone.json",
-      "sha1": "448682ae6c6889ce5af272adf537c564ab6db8aa"
     },
     {
       "path": "content/mods/terrablender.json",
