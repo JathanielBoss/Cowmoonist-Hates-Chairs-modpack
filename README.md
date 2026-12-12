@@ -54,88 +54,88 @@ Jade, JEI, Xaero's Minimap and World Map, and Mouse Tweaks are included. Sodium,
 <details>
 <summary>Click to expand</summary>
 
-- Create Vampirism
-- Advanced Weather
-- Architectury
-- Balm
-- Biomes O' Plenty
-- Bloodlines
-- CBC: Locometal Armor
-- Cloth Config v15 API
-- Create
-- Create Aeronautics
-- Create Big Cannons
-- Create Crafts & Additions
-- Create Ender Transmission
-- Create O' Plenty
-- Create Slice & Dice
-- Create: Aeroworks
-- Create: Biotech
-- Create: Loconautics
-- Create: Power Grid
-- Create: Steam 'n' Rails 1.21.1
-- Create:Lazy Tick
-- Curios API
-- Cyclops Core
-- Dashpanels
-- Delightful Creators
-- Distant Horizons
-- Distant Horizons SeedGen
-- EntityCulling
-- Every Compat
-- EvilCraft
-- Farmer's Delight
-- Ferrite Core
-- GeckoLib 4
-- GlitchCore
-- Gravestone Mod
-- Guide-API-VP
-- Holy Vampirism
-- ImmediatelyFast
-- Iris
-- Iron's Lib
-- Iron's Spells 'n Spellbooks
-- Jade
-- Just Enough Items
-- Kotlin for Forge
-- Let it Walk!
-- Lithium
-- MezzConfig
-- Moonlight Lib
-- Mouse Tweaks
-- Musket Mod
-- Neo Mantle
-- Neo Tinkers'
-- Nowheel
-- Ok Zoomer
-- Platform
-- Player Animator
-- Ponderer Lib
-- Resourcify
-- Ritchie's Projectile Library
-- Sable
-- Sable Sublevels on Xaero's Maps
-- Sodium
-- Sophisticated Backpacks
-- Sophisticated Core
-- Stone Zone
-- TerraBlender
-- Vampire Spells Addon
-- Vampire's Delight
-- Vampires Need Umbrellas
-- Vampiric Ageing
-- Vampirism
-- Vampirism Integrations
-- Vampirism: Raids & Patrols
-- VanillaBackport
-- Waystones
-- Waystones2Waypoints2
-- WaystonesSable
-- Werewolves
-- Xaero's Minimap
-- Xaero's World Map
-- YetAnotherConfigLib
-- e4mc
+- [Create Vampirism](https://modrinth.com/project/TrvqYCQD)
+- [Advanced Weather](https://modrinth.com/mod/advanced-weather)
+- [Architectury](https://modrinth.com/mod/architectury-api)
+- [Balm](https://modrinth.com/mod/balm)
+- [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty)
+- [Bloodlines](https://www.curseforge.com/minecraft/mc-mods/bloodlines)
+- [CBC: Locometal Armor](https://modrinth.com/mods?q=CBC+Locometal+Armor)
+- [Cloth Config v15 API](https://modrinth.com/mod/cloth-config)
+- [Create](https://modrinth.com/mod/create)
+- [Create Aeronautics](https://modrinth.com/mods?q=Create+Aeronautics)
+- [Create Big Cannons](https://modrinth.com/mod/create-big-cannons)
+- [Create Crafts & Additions](https://modrinth.com/mod/createaddition)
+- [Create Ender Transmission](https://modrinth.com/mods?q=Create+Ender+Transmission)
+- [Create O' Plenty](https://modrinth.com/mods?q=Create+O%27+Plenty)
+- [Create Slice & Dice](https://modrinth.com/mods?q=Create+Slice+%26+Dice)
+- [Create: Aeroworks](https://modrinth.com/mods?q=Create+Aeroworks)
+- [Create: Biotech](https://modrinth.com/mods?q=Create+Biotech)
+- [Create: Loconautics](https://modrinth.com/mods?q=Create+Loconautics)
+- [Create: Power Grid](https://modrinth.com/mods?q=Create+Power+Grid)
+- [Create: Steam 'n' Rails 1.21.1](https://modrinth.com/mods?q=Create+Steam+n+Rails)
+- [Create:Lazy Tick](https://modrinth.com/mods?q=Create+Lazy+Tick)
+- [Curios API](https://modrinth.com/mod/curios)
+- [Cyclops Core](https://modrinth.com/mod/cyclops-core)
+- [Dashpanels](https://modrinth.com/mods?q=Dashpanels)
+- [Delightful Creators](https://modrinth.com/mods?q=Delightful+Creators)
+- [Distant Horizons](https://modrinth.com/mod/distanthorizons)
+- [Distant Horizons SeedGen](https://modrinth.com/mods?q=Distant+Horizons+SeedGen)
+- [EntityCulling](https://modrinth.com/mod/entityculling)
+- [Every Compat](https://modrinth.com/mod/every-compat)
+- [EvilCraft](https://modrinth.com/mod/evilcraft)
+- [Farmer's Delight](https://modrinth.com/mod/farmers-delight)
+- [Ferrite Core](https://modrinth.com/mod/ferrite-core)
+- [GeckoLib 4](https://modrinth.com/mod/geckolib)
+- [GlitchCore](https://modrinth.com/mod/glitchcore)
+- [Gravestone Mod](https://modrinth.com/mods?q=Gravestone+Mod)
+- [Guide-API-VP](https://modrinth.com/mods?q=Guide-API-VP)
+- [Holy Vampirism](https://modrinth.com/mods?q=Holy+Vampirism)
+- [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast)
+- [Iris](https://modrinth.com/mod/iris)
+- [Iron's Lib](https://modrinth.com/mods?q=Iron%27s+Lib)
+- [Iron's Spells 'n Spellbooks](https://modrinth.com/mod/irons-spells-n-spellbooks)
+- [Jade](https://modrinth.com/mod/jade)
+- [Just Enough Items](https://modrinth.com/mod/jei)
+- [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge)
+- [Let it Walk!](https://modrinth.com/mods?q=Let+it+Walk)
+- [Lithium](https://modrinth.com/mod/lithium)
+- [MezzConfig](https://modrinth.com/mods?q=MezzConfig)
+- [Moonlight Lib](https://modrinth.com/mod/moonlight)
+- [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)
+- [Musket Mod](https://modrinth.com/mods?q=Musket+Mod)
+- [Neo Mantle](https://modrinth.com/mods?q=Mantle)
+- [Neo Tinkers'](https://modrinth.com/mods?q=Tinkers%27+Construct)
+- [Nowheel](https://modrinth.com/mods?q=Nowheel)
+- [Ok Zoomer](https://modrinth.com/mod/ok-zoomer)
+- [Platform](https://modrinth.com/mods?q=Platform)
+- [Player Animator](https://modrinth.com/mods?q=Player+Animator)
+- [Ponderer Lib](https://modrinth.com/mods?q=Ponderer)
+- [Resourcify](https://modrinth.com/mods?q=Resourcify)
+- [Ritchie's Projectile Library](https://modrinth.com/mods?q=Ritchie%27s+Projectile+Library)
+- [Sable](https://modrinth.com/mod/sable)
+- [Sable Sublevels on Xaero's Maps](https://modrinth.com/mods?q=Sable+Sublevels+on+Xaero%27s+Maps)
+- [Sodium](https://modrinth.com/mod/sodium)
+- [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks)
+- [Sophisticated Core](https://modrinth.com/mod/sophisticated-core)
+- [Stone Zone](https://modrinth.com/mods?q=Stone+Zone)
+- [TerraBlender](https://modrinth.com/mod/terrablender)
+- [Vampire Spells Addon](https://www.curseforge.com/projects/1350048)
+- [Vampire's Delight](https://modrinth.com/mod/vampires-delight)
+- [Vampires Need Umbrellas](https://modrinth.com/mods?q=Vampires+Need+Umbrellas)
+- [Vampiric Ageing](https://modrinth.com/mods?q=Vampiric+Ageing)
+- [Vampirism](https://modrinth.com/mod/vampirism)
+- [Vampirism Integrations](https://modrinth.com/mod/vampirism-integrations)
+- [Vampirism: Raids & Patrols](https://www.curseforge.com/minecraft/mc-mods/vampirism-raids-patrols)
+- [VanillaBackport](https://modrinth.com/mods?q=VanillaBackport)
+- [Waystones](https://modrinth.com/mod/waystones)
+- [Waystones2Waypoints2](https://modrinth.com/mods?q=Waystones2Waypoints2)
+- [WaystonesSable](https://modrinth.com/mods?q=WaystonesSable)
+- [Werewolves](https://modrinth.com/mod/werewolves)
+- [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap)
+- [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map)
+- [YetAnotherConfigLib](https://modrinth.com/mod/yacl)
+- [e4mc](https://modrinth.com/mod/e4mc)
 
 </details>
 
@@ -143,6 +143,7 @@ Jade, JEI, Xaero's Minimap and World Map, and Mouse Tweaks are included. Sodium,
 
 ## ℹ️ Notes
 
+- Vampirism: Raids & Patrols is an unofficial addon and isn't affiliated with the Vampirism team.
 - Some mods in this pack are in active development, so expect occasional bugs. Please report issues in the Issues tab.
 - This README was written with the help of generative AI.
 
