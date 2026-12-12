@@ -1,0 +1,384 @@
+{
+  "files": [
+    {
+      "path": "content/mods/advanced-weather.json",
+      "sha1": "674fbc0bd51d3851d1802907a104dab7f8ae5967"
+    },
+    {
+      "path": "content/mods/architectury-api.json",
+      "sha1": "535324c1fb372a769c61afa872946aa118391885"
+    },
+    {
+      "path": "content/mods/balm.json",
+      "sha1": "69030a6cdaf47ecafa8fa6bac1b0354f4ed1dfc1"
+    },
+    {
+      "path": "content/mods/biomes-o-plenty.json",
+      "sha1": "78c45de53f7193330f1facfaac45c71d193bd54c"
+    },
+    {
+      "path": "content/mods/bloodlines.json",
+      "sha1": "2836eb52b9344a5252bed3c7e1d533fbfa416b3c"
+    },
+    {
+      "path": "content/mods/cbc-locometal-armor.json",
+      "sha1": "dd22f453bf38dd17627814a8c6fc65a62ab467a8"
+    },
+    {
+      "path": "content/mods/cloth-config.json",
+      "sha1": "f4496b5591805bdbf2c9844c06d93d3e025c1150"
+    },
+    {
+      "path": "content/mods/create-aeronautics.json",
+      "sha1": "98791cfb436d372c8da9ae15f630c3d68cc14a2b"
+    },
+    {
+      "path": "content/mods/create-aeroworks.json",
+      "sha1": "a3a61a7243a21ddca5777ae95b6b70e3dde1c4e0"
+    },
+    {
+      "path": "content/mods/create-big-cannons.json",
+      "sha1": "f5128cf5f1964218f37b39f74a53aad4af0f198d"
+    },
+    {
+      "path": "content/mods/create-biotech.json",
+      "sha1": "89e88c8761b683bcfad6211888ba918bbc5ce2fb"
+    },
+    {
+      "path": "content/mods/create-ender-transmission.json",
+      "sha1": "7c2cd7c20708a894d311618311f4081850ecb883"
+    },
+    {
+      "path": "content/mods/create-nowheel.json",
+      "sha1": "ac6ece44a631655e6f4efcb5b524f24a60f8a7d6"
+    },
+    {
+      "path": "content/mods/create-steam-n-rails-1-21-1.json",
+      "sha1": "f45a96a444d8cb26415e2e5b506e0da2c85bdce3"
+    },
+    {
+      "path": "content/mods/create-vampirism.json",
+      "sha1": "f88a65d8413f84dec5b0f17e52cbe3579df5bfb2"
+    },
+    {
+      "path": "content/mods/create-xaeros-map.json",
+      "sha1": "82c46ce0bf9bb05f682d6df4bf09209c8ce92d86"
+    },
+    {
+      "path": "content/mods/create.json",
+      "sha1": "208571cffa3e1ab03e4df535633960aaf61f96a3"
+    },
+    {
+      "path": "content/mods/createaddition.json",
+      "sha1": "d08af440fa524cda551ef7b81d874fbc8efeec4d"
+    },
+    {
+      "path": "content/mods/createlazytick.json",
+      "sha1": "aed0de713eeb9afa3209de1242cf5e19c28ecdb3"
+    },
+    {
+      "path": "content/mods/createoplenty.json",
+      "sha1": "3f902decc7659c48ca3e5c35523611e6de285418"
+    },
+    {
+      "path": "content/mods/curios.json",
+      "sha1": "3cf706df19c20ffb2ecacb6a992c9c11e5de937e"
+    },
+    {
+      "path": "content/mods/cyclops-core.json",
+      "sha1": "9887a7ce80f72065aca4444e0806b30796f132d7"
+    },
+    {
+      "path": "content/mods/dashpanels.json",
+      "sha1": "6c5be48969eefdfb75da06e899a09321ae99e4b7"
+    },
+    {
+      "path": "content/mods/delightful-creators.json",
+      "sha1": "f0fe5512e9a8a6787e4c81b62b6c7ab9194d6c51"
+    },
+    {
+      "path": "content/mods/distant-horizons-seedgen.json",
+      "sha1": "c997c46ee3a1a8417a9523a7c15b0f2aaf8bd142"
+    },
+    {
+      "path": "content/mods/distanthorizons.json",
+      "sha1": "bd4493137072372ef93c12a44c9cf9b543bb774e"
+    },
+    {
+      "path": "content/mods/e4mc.json",
+      "sha1": "3f239137df6793609c97437163941a5baf5f2a2c"
+    },
+    {
+      "path": "content/mods/entityculling.json",
+      "sha1": "20ffd3185c9ce81f10a56f593bd6a2e29ec20540"
+    },
+    {
+      "path": "content/mods/every-compat.json",
+      "sha1": "b304264824b135e3c491873a8c1b751b79fc3b73"
+    },
+    {
+      "path": "content/mods/evilcraft.json",
+      "sha1": "bc75c7b56f20353603e3b397fb142080237165a8"
+    },
+    {
+      "path": "content/mods/farmers-delight.json",
+      "sha1": "b80be2b581c0f5e152f3f21b95cec2096a3ff697"
+    },
+    {
+      "path": "content/mods/ferrite-core.json",
+      "sha1": "2834def0f1db3833577a9b6421c305c21b43be41"
+    },
+    {
+      "path": "content/mods/geckolib.json",
+      "sha1": "e4e0ea2ce5082e771049487038917d3cba34f2cb"
+    },
+    {
+      "path": "content/mods/glitchcore.json",
+      "sha1": "42c2a8dd1a57321af6dd07a8051df398616f6056"
+    },
+    {
+      "path": "content/mods/gravestone-mod.json",
+      "sha1": "354410e92842ba7cc0648ca2d5e7fb1990dd468d"
+    },
+    {
+      "path": "content/mods/guide-api.json",
+      "sha1": "4e5c3b4cd5d513f10138d931c588f0c20010bffd"
+    },
+    {
+      "path": "content/mods/holy-vampirism.json",
+      "sha1": "87fd3c3232d4c2efe8fff7238bde77190ed6b62f"
+    },
+    {
+      "path": "content/mods/immediatelyfast.json",
+      "sha1": "ec351d5428fd66364da619c1ec7bb367b380f419"
+    },
+    {
+      "path": "content/mods/iris.json",
+      "sha1": "c9db4aa419be1001ea66729233dbbd77021b18f9"
+    },
+    {
+      "path": "content/mods/irons-lib.json",
+      "sha1": "133517377b55ee0b3372267351fc9736c3cb2cce"
+    },
+    {
+      "path": "content/mods/irons-spells-n-spellbooks.json",
+      "sha1": "16c9807f01ff0bc16dae8fec43a02104466fbf12"
+    },
+    {
+      "path": "content/mods/jade.json",
+      "sha1": "290799a174bea32d5c0fc749708927b22655e1f8"
+    },
+    {
+      "path": "content/mods/jei.json",
+      "sha1": "1ff72554e734bca0a21eca6209579cc55b4ee606"
+    },
+    {
+      "path": "content/mods/kotlin-for-forge.json",
+      "sha1": "a5e5bb67727139e097948650296b1e3311d53a6c"
+    },
+    {
+      "path": "content/mods/let-it-walk.json",
+      "sha1": "0a434093ce64126d64da4b8a43d5b76c53947f87"
+    },
+    {
+      "path": "content/mods/lithium.json",
+      "sha1": "44fbb020791ac0e7e32eb8c6c5acf3ad96bdab73"
+    },
+    {
+      "path": "content/mods/loconautics.json",
+      "sha1": "e4b31c5e5cbfa15a1725c66873956841a39aa203"
+    },
+    {
+      "path": "content/mods/mezzconfig.json",
+      "sha1": "4c21d95ad868220d49d18a5ec189ddf05118a880"
+    },
+    {
+      "path": "content/mods/moonlight.json",
+      "sha1": "1c462f8495aa2ad35f4677ad96ed15df728bf4b1"
+    },
+    {
+      "path": "content/mods/mouse-tweaks.json",
+      "sha1": "1201c142a198ec9c476e24fce31b03f84e301806"
+    },
+    {
+      "path": "content/mods/musket-mod.json",
+      "sha1": "cad62dffbb2df5702752a4d72a059aca99bf7064"
+    },
+    {
+      "path": "content/mods/neomantle.json",
+      "sha1": "7b80bfb08525a49c43b2f46b864c4e8329958d53"
+    },
+    {
+      "path": "content/mods/neotinkers.json",
+      "sha1": "3d99ae6b9409d6982475a3b5db27d72a707b8690"
+    },
+    {
+      "path": "content/mods/ok-zoomer.json",
+      "sha1": "3526643b9600242422c55b77b54b0ff39fe53c2a"
+    },
+    {
+      "path": "content/mods/platform.json",
+      "sha1": "66276d7c49f03cdaa52067fa1ab5f2907d194315"
+    },
+    {
+      "path": "content/mods/playeranimator.json",
+      "sha1": "6a72aa930ee2a16ae588dc7a95a269b44799bb5d"
+    },
+    {
+      "path": "content/mods/ponderer-lib.json",
+      "sha1": "e15cbe336a0eefe5fdadac21e8784b504f6ffe7d"
+    },
+    {
+      "path": "content/mods/power-grid.json",
+      "sha1": "8d5e3f41649f56679a04ef567c7857df5b463d65"
+    },
+    {
+      "path": "content/mods/resourcify.json",
+      "sha1": "9136152dc83f550fb71956dbd8d889b0d27d4032"
+    },
+    {
+      "path": "content/mods/rpl.json",
+      "sha1": "f56e9b6c92a9f5a27003c2f76073be79a305eb6b"
+    },
+    {
+      "path": "content/mods/sable.json",
+      "sha1": "41d499a0330de4e142ed09339b481ac63cf18d48"
+    },
+    {
+      "path": "content/mods/slice-and-dice.json",
+      "sha1": "ecb59161578f5d43ba2d9d113a84c867957ce873"
+    },
+    {
+      "path": "content/mods/sodium.json",
+      "sha1": "99d63eea1637a3d106d048874e3ed42663866ba9"
+    },
+    {
+      "path": "content/mods/sophisticated-backpacks.json",
+      "sha1": "0e1636f5595d14ba66cdb6f30207bed8c75b5f5a"
+    },
+    {
+      "path": "content/mods/sophisticated-core.json",
+      "sha1": "5f47dcddfe70d01afa4d2d8545577f8b153cd9a0"
+    },
+    {
+      "path": "content/mods/stone-zone.json",
+      "sha1": "448682ae6c6889ce5af272adf537c564ab6db8aa"
+    },
+    {
+      "path": "content/mods/terrablender.json",
+      "sha1": "bacf42179ce22453c45f0d664be83404f3c26ed6"
+    },
+    {
+      "path": "content/mods/vampires-delight.json",
+      "sha1": "a02258da4c0fa336ed4fd26b41ef9801650279ed"
+    },
+    {
+      "path": "content/mods/vampires-need-umbrellas.json",
+      "sha1": "62fc4db26fbab80e5b2e62125dffcbd1cfa86452"
+    },
+    {
+      "path": "content/mods/vampiric-ageing-a-vampirism-addon.json",
+      "sha1": "9377887603bdb1d6a44367a40373d88a02a4141d"
+    },
+    {
+      "path": "content/mods/vampirism-become-a-vampire.json",
+      "sha1": "992527ab08861e088e12b12cd098707d000c06f2"
+    },
+    {
+      "path": "content/mods/vampirism-integrations.json",
+      "sha1": "1bba9ffef6ebbd64293f247f0c3906bb32490ffc"
+    },
+    {
+      "path": "content/mods/vampirism-irons-spells-compatibility.json",
+      "sha1": "e24315c6723b64626cf1215cb120d1fc7f55d428"
+    },
+    {
+      "path": "content/mods/vampirism-raids-patrols.json",
+      "sha1": "fe4f534479a87b3314c4c2144bc2679dbbc1c2d3"
+    },
+    {
+      "path": "content/mods/vanillabackport.json",
+      "sha1": "d53cbeb1a4970993d93bff3e6130d23076f7bfd0"
+    },
+    {
+      "path": "content/mods/waystones-sable.json",
+      "sha1": "e8698e478fac92a90addd5793d2b9210ab90ab66"
+    },
+    {
+      "path": "content/mods/waystones.json",
+      "sha1": "7e021aa5479097f424a15e2e8506626789f5327a"
+    },
+    {
+      "path": "content/mods/werewolves.json",
+      "sha1": "5754fcde9938fa17c6f900a0d94b85fc83a50501"
+    },
+    {
+      "path": "content/mods/xaeros-minimap-world-map-waystones-compatibility-forge.json",
+      "sha1": "a866b67c757c849249a4683db4f8a3b9218228a0"
+    },
+    {
+      "path": "content/mods/xaeros-minimap.json",
+      "sha1": "75b2ba080135fdcf15d9ec676add45d10a3b1be7"
+    },
+    {
+      "path": "content/mods/xaeros-world-map.json",
+      "sha1": "bdbdebb042078e69bf453b8230a6a95bd1d10c99"
+    },
+    {
+      "path": "content/mods/yacl.json",
+      "sha1": "5740bc5dabb506d867fe4eed1f64001214bba6be"
+    },
+    {
+      "path": "content/resourcepacks/3d-muskets.json",
+      "sha1": "185de8dbeb8e208223ade00febcc162e039955f1"
+    },
+    {
+      "path": "content/resourcepacks/new-look-for-vampire-mobs.json",
+      "sha1": "889702a1b04c27eb7893c511a7ac72e8c4d78ef8"
+    },
+    {
+      "path": "content/resourcepacks/vampirism-custom-spawn.json",
+      "sha1": "179b6cc65315db4240be2e6c6908cb251202997c"
+    },
+    {
+      "path": "content/shaders/bsl-shaders.json",
+      "sha1": "e18b21281dc5306404fa8f15837f860c94420a97"
+    },
+    {
+      "path": "content/shaders/complementary-reimagined.json",
+      "sha1": "40fdcc1ea8a523690d0540f90b2fbc9e572ed837"
+    },
+    {
+      "path": "content/shaders/complementary-unbound.json",
+      "sha1": "09e24d80b406f4cb77ff6882a2cc189ee1725cf9"
+    },
+    {
+      "path": "content/shaders/noble.json",
+      "sha1": "0507f6a7a99943509bf31e2236d7406e03d236f0"
+    },
+    {
+      "path": "content/shaders/photon-shader.json",
+      "sha1": "16e3143aeb97de8a47bc7b35003d060b216cccab"
+    },
+    {
+      "path": "content/shaders/rethinking-voxels.json",
+      "sha1": "589b89feec3b98b035a239b975cd5616c8013594"
+    },
+    {
+      "path": "content/shaders/shrimple.json",
+      "sha1": "a98df8f08aee5ca7ee256c7495ae83048b31e332"
+    },
+    {
+      "path": "content/shaders/solas-shader.json",
+      "sha1": "405913f9eb95e74565b3d024b44512e848be16b1"
+    },
+    {
+      "path": "overrides/icon.png",
+      "sha1": "a72484b4c19a2b9961be074e17abab1aab59c493"
+    },
+    {
+      "path": "overrides/options.txt",
+      "sha1": "6ce7c67455306e7df61785f740c7ada072a74490"
+    }
+  ]
+}

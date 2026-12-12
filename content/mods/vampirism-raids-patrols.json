@@ -1,0 +1,23 @@
+{
+  "name": "Vampirism: Raids & Patrols — Rule the Battlefield!",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1689951",
+      "slug": "vampirism-raids-patrols",
+      "versionId": "10090800",
+      "versionNumber": "Vampirism: Raids & Patrols 0.7.0",
+      "filename": "vp-release-0.7.0.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10090/800/vp-release-0.7.0.jar",
+      "sha1": "c9b695a9b340fec991c8c40c201254996881ff74",
+      "fileSize": 52489385
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

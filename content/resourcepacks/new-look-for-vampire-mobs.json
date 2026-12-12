@@ -1,0 +1,23 @@
+{
+  "name": "New Look for Vampire Mobs",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "9CtWvq4Q",
+      "slug": "new-look-for-vampire-mobs",
+      "versionId": "kJwW7DUG",
+      "versionNumber": "1.20.1",
+      "filename": "vampirism_pack-1.0.1-resourcepack-1.20.1.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/9CtWvq4Q/versions/kJwW7DUG/vampirism_pack-1.0.1-resourcepack-1.20.1.zip",
+      "sha1": "94ce3cc1cb726e4dd8a9dfd841892ecf68526dc7",
+      "sha512": "44e76bcb49dc145a03475c3411674948c62b6351f24cd319f4d8857903598bf50897f0b09985cfdd5089251c06475eaa0fe4ec603a66f8d801b7e07cf21d6135",
+      "fileSize": 41090
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

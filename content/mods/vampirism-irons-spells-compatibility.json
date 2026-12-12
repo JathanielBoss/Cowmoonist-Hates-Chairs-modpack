@@ -1,0 +1,34 @@
+{
+  "name": "Vampirism Iron's Spells Compatibility",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "8D0TiNOF",
+      "slug": "vampirism-irons-spells-compatibility",
+      "versionId": "TmMlf1GF",
+      "versionNumber": "1.21.1-0.0.10",
+      "filename": "vampire_spells_addon-neoforge-1.21.1-0.0.10.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/8D0TiNOF/versions/TmMlf1GF/vampire_spells_addon-neoforge-1.21.1-0.0.10.jar",
+      "sha1": "3d3ce2c37f1de80dfb6c7762ead65652cf104f72",
+      "sha512": "cee0864880fca87c6a151ee079be0b94a088e662500e565483074d08ad14c039819713fd9e4c663a713d6232ceefa0567aa97308dcc5604cb7f8931021382d79",
+      "fileSize": 101106
+    },
+    "curseforge": {
+      "id": "1350048",
+      "slug": "vampirism-irons-spells-compatibility",
+      "versionId": "9226160",
+      "versionNumber": "vampire_spells_addon-neoforge-1.21.1-0.0.10.jar",
+      "filename": "vampire_spells_addon-neoforge-1.21.1-0.0.10.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9226/160/vampire_spells_addon-neoforge-1.21.1-0.0.10.jar",
+      "sha1": "3d3ce2c37f1de80dfb6c7762ead65652cf104f72",
+      "fileSize": 101106
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

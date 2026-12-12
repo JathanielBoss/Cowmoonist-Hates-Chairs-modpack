@@ -1,0 +1,36 @@
+{
+  "name": "Musket Mod",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "967vM4zw",
+      "slug": "musket-mod",
+      "versionId": "hro6S6DK",
+      "versionNumber": "1.5.4",
+      "filename": "musketmod-1.21.1-neoforge-1.5.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/967vM4zw/versions/hro6S6DK/musketmod-1.21.1-neoforge-1.5.4.jar",
+      "sha1": "1ba2e36a016afa739eae4e036f24791fd0f91cd3",
+      "sha512": "a1a544293057232305c75ffb288a33592115cda83471dd508b4a8fc27ff5332be0c57c0961bc57a34077f437c3ddd3bb6c9f3bf84dc9c813be7d8919a79fcf6c",
+      "fileSize": 446337
+    },
+    "curseforge": {
+      "id": "354562",
+      "slug": "ewewukeks-musket-mod",
+      "versionId": "5805570",
+      "versionNumber": "1.21.1-NeoForge-1.5.4",
+      "filename": "musketmod-1.21.1-neoforge-1.5.4.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/5805/570/musketmod-1.21.1-neoforge-1.5.4.jar",
+      "sha1": "1ba2e36a016afa739eae4e036f24791fd0f91cd3",
+      "fileSize": 446337
+    }
+  },
+  "dependents": [
+    "CnHKbzuv"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

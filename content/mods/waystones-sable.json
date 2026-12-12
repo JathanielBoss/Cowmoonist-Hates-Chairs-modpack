@@ -1,0 +1,34 @@
+{
+  "name": "Waystones: Sable (Create Aeronautics Addon)",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "BxhPGfcK",
+      "slug": "waystones-sable",
+      "versionId": "oFvFX8W4",
+      "versionNumber": "2.0.0-SNAPSHOT",
+      "filename": "waystonessable-2.0.0-SNAPSHOT.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/BxhPGfcK/versions/oFvFX8W4/waystonessable-2.0.0-SNAPSHOT.jar",
+      "sha1": "a1232c2ba255dffecfe7e24551928eaec503f472",
+      "sha512": "4feeb8978879bae5f4d48df55fee541b2e0ac803106baded3845a0c18108445818eba3729ac210e1ace7cf6e6c15303d8b0d9746bb6c4a5fb7230fee37d2d6cd",
+      "fileSize": 136386
+    },
+    "curseforge": {
+      "id": "1524471",
+      "slug": "waystones-sable",
+      "versionId": "9588137",
+      "versionNumber": "waystonessable-2.0.0-SNAPSHOT",
+      "filename": "waystonessable-2.0.0-SNAPSHOT.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9588/137/waystonessable-2.0.0-SNAPSHOT.jar",
+      "sha1": "a1232c2ba255dffecfe7e24551928eaec503f472",
+      "fileSize": 136386
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

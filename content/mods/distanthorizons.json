@@ -1,0 +1,34 @@
+{
+  "name": "Distant Horizons",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "uCdwusMi",
+      "slug": "distanthorizons",
+      "versionId": "9w34y8ai",
+      "versionNumber": "3.3.3-1.21.1",
+      "filename": "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "sha1": "4357b4d19fab818780c94f0e43dad1cc931634b2",
+      "sha512": "d14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed",
+      "fileSize": 28289212
+    },
+    "curseforge": {
+      "id": "508933",
+      "slug": "distant-horizons",
+      "versionId": "9004764",
+      "versionNumber": "3.3.3 - 1.21.1 neo/fabric",
+      "filename": "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9004/764/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "sha1": "4357b4d19fab818780c94f0e43dad1cc931634b2",
+      "fileSize": 28289212
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

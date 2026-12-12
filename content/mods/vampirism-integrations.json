@@ -1,0 +1,34 @@
+{
+  "name": "Vampirism Integrations",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ygTFuViO",
+      "slug": "vampirism-integrations",
+      "versionId": "ua6OU2jv",
+      "versionNumber": "1.21.1-1.10.2",
+      "filename": "vampirism_integrations-1.21.1-1.10.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ygTFuViO/versions/ua6OU2jv/vampirism_integrations-1.21.1-1.10.2.jar",
+      "sha1": "d0f3a4378aea64c1abf352b0846400d075fdcced",
+      "sha512": "7eb89de58eea6d68ef3ac3e27c470703dcbc569def15c3876d67f0dd0b3cb15e2edc100537ce597b1ce941cdfd7982bfd71608c2055fae98213d45b841c980fd",
+      "fileSize": 305825
+    },
+    "curseforge": {
+      "id": "282433",
+      "slug": "vampirism-integrations",
+      "versionId": "8346262",
+      "versionNumber": "VampirismIntegrations-1.21.1-1.10.2",
+      "filename": "vampirism_integrations-1.21.1-1.10.2.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8346/262/vampirism_integrations-1.21.1-1.10.2.jar",
+      "sha1": "d0f3a4378aea64c1abf352b0846400d075fdcced",
+      "fileSize": 305825
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

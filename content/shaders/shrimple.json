@@ -1,0 +1,23 @@
+{
+  "name": "Shrimple",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "BS9T99lD",
+      "slug": "shrimple",
+      "versionId": "tAx0UOBX",
+      "versionNumber": "v0.12",
+      "filename": "Shrimple_v0.12.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/BS9T99lD/versions/tAx0UOBX/Shrimple_v0.12.zip",
+      "sha1": "03f9a8e9c14f53a9c7ed33d89316ec930ab501cc",
+      "sha512": "f294a570889be5397e3b21bdf7376b0dfc30b3ab0adf03ce994e682605374484b6fea4d2d0f6c4b83c54f2787dcc6d2b3a8387fe3dc4b7cb5ca7915d21d1fcd1",
+      "fileSize": 10884315
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

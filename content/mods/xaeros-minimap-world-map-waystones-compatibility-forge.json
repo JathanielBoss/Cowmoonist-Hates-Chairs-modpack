@@ -1,0 +1,34 @@
+{
+  "name": "Xaero's Minimap & World Map - Waystones Compatibility",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "7mLhyqIY",
+      "slug": "xaeros-minimap-world-map-waystones-compatibility-forge",
+      "versionId": "k8wIAiWT",
+      "versionNumber": "2.1.0",
+      "filename": "xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/7mLhyqIY/versions/k8wIAiWT/xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.jar",
+      "sha1": "88abd70fae3e78dc6c2fdfc726bc453f97494c19",
+      "sha512": "440da659b1c406ff410841248a28adba60b73f3d91f513ba335b9e5d44b3e48ab63d5ecc86484ff1e3d1a4f7830ad7566fc1efec2a03eba3c958b414b61feea0",
+      "fileSize": 7308
+    },
+    "curseforge": {
+      "id": "887484",
+      "slug": "xaeros-minimap-world-map-waystones-compability",
+      "versionId": "7976140",
+      "versionNumber": "Xaero's - Waystones Compatibility - NeoForge 1.21.1",
+      "filename": "xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/7976/140/xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.jar",
+      "sha1": "88abd70fae3e78dc6c2fdfc726bc453f97494c19",
+      "fileSize": 7308
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

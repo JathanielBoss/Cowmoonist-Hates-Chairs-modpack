@@ -1,0 +1,34 @@
+{
+  "name": "Vampire's Delight",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "9Vo2deFq",
+      "slug": "vampires-delight",
+      "versionId": "oe9B4zXP",
+      "versionNumber": "0.1.12b",
+      "filename": "VampiresDelight-1.21.1-0.1.12b.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/9Vo2deFq/versions/oe9B4zXP/VampiresDelight-1.21.1-0.1.12b.jar",
+      "sha1": "cea638061c8edfcba42e2b39e8c6af5a835bb8f6",
+      "sha512": "89d44eb80dfaa8149a3e21a6f4ac81b1c3a5af626a777127c7b7aacabe999f7627ab9fb33eb4dbc71a7a2395fcf0027507aede015c5720203df6affb49b75488",
+      "fileSize": 1087264
+    },
+    "curseforge": {
+      "id": "939092",
+      "slug": "vampires-delight",
+      "versionId": "8036636",
+      "versionNumber": "VampiresDelight-1.21.1-0.1.12b",
+      "filename": "VampiresDelight-1.21.1-0.1.12b.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8036/636/VampiresDelight-1.21.1-0.1.12b.jar",
+      "sha1": "cea638061c8edfcba42e2b39e8c6af5a835bb8f6",
+      "fileSize": 1087264
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

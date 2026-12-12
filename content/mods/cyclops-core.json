@@ -1,0 +1,30 @@
+{
+  "name": "Cyclops Core",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Z9DM0LJ4",
+      "slug": "cyclops-core",
+      "versionId": "mbABgx56",
+      "versionNumber": "1.21.1-1.30.2",
+      "filename": "cyclopscore-1.21.1-neoforge-1.30.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Z9DM0LJ4/versions/mbABgx56/cyclopscore-1.21.1-neoforge-1.30.2.jar",
+      "sha1": "6c83f6be971795ac1448f5b8007de3aa6abaa98e",
+      "sha512": "c5e7d8680963501908eec19b009e2f8b7265768a13f69bb4d581ad71d16c2e2aa11497da64ac7bae9a561009663fea7fc655a7029a68e3d2579a53f63419564b",
+      "fileSize": 1164515
+    },
+    "curseforge": {
+      "id": "232758",
+      "slug": "cyclops-core"
+    }
+  },
+  "dependents": [
+    "3ANq2btA"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

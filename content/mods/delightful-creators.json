@@ -1,0 +1,34 @@
+{
+  "name": "Delightful Creators",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "jmJ87gsb",
+      "slug": "delightful-creators",
+      "versionId": "xde79BbO",
+      "versionNumber": "1.2.1",
+      "filename": "delightfulcreators-1.2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jmJ87gsb/versions/xde79BbO/delightfulcreators-1.2.1.jar",
+      "sha1": "c9e15a764327fe199c05783197c19ddbd7b439d8",
+      "sha512": "ec3d279fcf90c11cab76b466cc9df74fd33d0054c1d53ce9ae169560c87b8d5ba8e9f9ef2cafc63d181c2c6847d920e1a74050fb4598eef86fd9677429068358",
+      "fileSize": 413017
+    },
+    "curseforge": {
+      "id": "1275340",
+      "slug": "delightful-creators-forge",
+      "versionId": "8530731",
+      "versionNumber": "delightfulcreators-1.2.1.jar",
+      "filename": "delightfulcreators-1.2.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8530/731/delightfulcreators-1.2.1.jar",
+      "sha1": "c9e15a764327fe199c05783197c19ddbd7b439d8",
+      "fileSize": 413017
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

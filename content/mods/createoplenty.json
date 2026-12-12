@@ -1,0 +1,34 @@
+{
+  "name": "Create: Create O' Plenty (Create + Biomes O' Plenty Mod compat)",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "HgWaxodv",
+      "slug": "createoplenty",
+      "versionId": "k7AAVyW3",
+      "versionNumber": "3.0",
+      "filename": "CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/HgWaxodv/versions/k7AAVyW3/CreateOPlenty-NeoForge-Create%2B6.0.7-3.0.jar",
+      "sha1": "9c636f52e9354fdccc0b53201c22dfb5887f0589",
+      "sha512": "758ef597ea2f1767d6f7a17bc6ea43c3a441b15fb8ff48d2bdcf71a7168f28e903d19c47547ac7fda3a02cd7c324ea7baab8ead18593b17a3799ae15642d77ec",
+      "fileSize": 45837
+    },
+    "curseforge": {
+      "id": "1351997",
+      "slug": "create-o-plenty",
+      "versionId": "7476105",
+      "versionNumber": "CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar",
+      "filename": "CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/7476/105/CreateOPlenty-NeoForge-Create%2b6.0.7-3.0.jar",
+      "sha1": "9c636f52e9354fdccc0b53201c22dfb5887f0589",
+      "fileSize": 45837
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

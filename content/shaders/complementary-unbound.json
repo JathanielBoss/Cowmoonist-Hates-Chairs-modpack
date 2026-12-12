@@ -1,0 +1,23 @@
+{
+  "name": "Complementary Shaders - Unbound",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "R6NEzAwj",
+      "slug": "complementary-unbound",
+      "versionId": "QJiYQisE",
+      "versionNumber": "r5.10",
+      "filename": "ComplementaryUnbound_r5.10.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip",
+      "sha1": "7a9a6b667b89d6b442837c5c367cd6cc8356b400",
+      "sha512": "bccfca6b07ea4c75b3d7c8bfb875de54ecb3ce4416c960194974d887b65c2aebc9ebd2f6911356bdcb2b0f8740ce70adbf2fdf2e39698616c194104400f70e62",
+      "fileSize": 567391
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

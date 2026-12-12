@@ -1,0 +1,23 @@
+{
+  "name": "Let it Walk!",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1780503",
+      "slug": "let-it-walk",
+      "versionId": "9867986",
+      "versionNumber": "let_it_walk-1.0.0.jar",
+      "filename": "let_it_walk-1.0.0.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9867/986/let_it_walk-1.0.0.jar",
+      "sha1": "dd12570531aa60466067c677ae0da29bb7200ca5",
+      "fileSize": 1177338
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

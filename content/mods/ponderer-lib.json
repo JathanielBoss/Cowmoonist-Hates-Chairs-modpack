@@ -1,0 +1,34 @@
+{
+  "name": "Ponderer Lib",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "eAIbOexg",
+      "slug": "ponderer-lib",
+      "versionId": "7YMhCDN0",
+      "versionNumber": "0.1.2",
+      "filename": "pondererlib-1.21.1-neoforge-0.1.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/eAIbOexg/versions/7YMhCDN0/pondererlib-1.21.1-neoforge-0.1.2.jar",
+      "sha1": "63a6400df643cadbec595ca27f0725e116b1a905",
+      "sha512": "7ca5848c420c2deacd537b7112245cad7b9d34ae584e5c64eefb1ad703d123e7e3bbcae34c571f229acf6c4dfd4bd0a9fbf380040b5a2b8b72e3602f24e84d01",
+      "fileSize": 2160032
+    },
+    "curseforge": {
+      "id": "1808352",
+      "slug": "ponderer-lib",
+      "versionId": "9747865",
+      "versionNumber": "Ponderer Lib - [NeoForge] 1.21.1 - 0.1.2",
+      "filename": "pondererlib-1.21.1-neoforge-0.1.2.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9747/865/pondererlib-1.21.1-neoforge-0.1.2.jar",
+      "sha1": "63a6400df643cadbec595ca27f0725e116b1a905",
+      "fileSize": 2160032
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Vampires Need Umbrellas",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "FaUysFni",
+      "slug": "vampires-need-umbrellas",
+      "versionId": "gA6GeHzf",
+      "versionNumber": "1.21.1-1.0.3",
+      "filename": "VampiresNeedUmbrellas-1.21.1-1.0.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/FaUysFni/versions/gA6GeHzf/VampiresNeedUmbrellas-1.21.1-1.0.3.jar",
+      "sha1": "80b0bde4bb57fc3109585232df348e1820277d1b",
+      "sha512": "a15d8336f7f73b9b12245b7f222bfd2acf452572406661ba720b768528934dbfa558c4014bdcb466795aaea22d39c1b6122c975249e9e0c4738120acc4d0d57e",
+      "fileSize": 248085
+    },
+    "curseforge": {
+      "id": "364129",
+      "slug": "vampires-need-umbrellas",
+      "versionId": "6902555",
+      "versionNumber": "VampiresNeedUmbrellas-1.21.1-1.0.3.jar",
+      "filename": "VampiresNeedUmbrellas-1.21.1-1.0.3.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/6902/555/VampiresNeedUmbrellas-1.21.1-1.0.3.jar",
+      "sha1": "80b0bde4bb57fc3109585232df348e1820277d1b",
+      "fileSize": 248085
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

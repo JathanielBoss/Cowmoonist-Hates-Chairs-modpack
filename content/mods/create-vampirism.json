@@ -1,0 +1,34 @@
+{
+  "name": "Create Vampirism",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "TrvqYCQD",
+      "slug": "create-vampirism",
+      "versionId": "xSRV3rQz",
+      "versionNumber": "1.0",
+      "filename": "create_vampirism-1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/TrvqYCQD/versions/xSRV3rQz/create_vampirism-1.0.jar",
+      "sha1": "e27945d169fba07f8557fc29854086f1a2a307c3",
+      "sha512": "d8ae900e1936e91281277f6978063268ffb12a2e19079af0d5b3a4cfdb113884b0d1aaa3af732786575f7d5e9b560eaa407a2a5f3bb4618462a7155b6a9e30b6",
+      "fileSize": 287207
+    },
+    "curseforge": {
+      "id": "1238539",
+      "slug": "create-vampirism",
+      "versionId": "8198231",
+      "versionNumber": "create vampirism 1.0 [Neoforge 1.21.1]",
+      "filename": "create_vampirism-1.0.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8198/231/create_vampirism-1.0.jar",
+      "sha1": "e27945d169fba07f8557fc29854086f1a2a307c3",
+      "fileSize": 287207
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

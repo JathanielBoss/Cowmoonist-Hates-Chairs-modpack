@@ -1,0 +1,23 @@
+{
+  "name": "Vampiric Ageing - A Vampirism Addon",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "906331",
+      "slug": "vampiric-ageing-a-vampirism-addon",
+      "versionId": "8474250",
+      "versionNumber": "Vampiric Ageing 1.21-1.4.21",
+      "filename": "vampiricageing-1.21-1.4.21.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8474/250/vampiricageing-1.21-1.4.21.jar",
+      "sha1": "45b93471af93f3a1e7050688935640306c4c3b01",
+      "fileSize": 229919
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

@@ -1,0 +1,101 @@
+# Cowmoonist hates chairs
+
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 82 mods, 3 resource packs, 8 shaders
+
+## Contents
+
+- [3D Muskets](https://modrinth.com/project/3d-muskets) `1.2-Backport`
+- [Advanced Weather](https://modrinth.com/project/advanced-weather) `0.1.4`
+- [Architectury API](https://modrinth.com/project/architectury-api) `13.0.12+neoforge`
+- [Balm](https://modrinth.com/project/balm) `21.0.67+neoforge-1.21.1`
+- [Biomes O' Plenty](https://modrinth.com/project/biomes-o-plenty) `21.1.0.14`
+- [Bloodlines - A Vampirism Addon](https://www.curseforge.com/projects/1073052) `Bloodlines 1.21-3.0.9`
+- [BSL Shaders](https://modrinth.com/project/bsl-shaders) `10.1.8`
+- [CBC: Locometal Armor](https://modrinth.com/project/cbc-locometal-armor) `2.0.0`
+- [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.140+neoforge`
+- [Complementary Shaders - Reimagined](https://modrinth.com/project/complementary-reimagined) `r5.10`
+- [Complementary Shaders - Unbound](https://modrinth.com/project/complementary-unbound) `r5.10`
+- [Create](https://modrinth.com/project/create) `6.0.10+mc1.21.1`
+- [Create - Xaero's map](https://modrinth.com/project/create-xaeros-map) `1.4.2`
+- [Create Aeronautics](https://modrinth.com/project/create-aeronautics) `1.3.3+mc1.21.1`
+- [Create Big Cannons](https://modrinth.com/project/create-big-cannons) `5.11.7`
+- [Create Crafts & Additions](https://modrinth.com/project/createaddition) `neoforge-1.21.1-1.7.2`
+- [Create Slice & Dice](https://modrinth.com/project/slice-and-dice) `4.3.4`
+- [Create Vampirism](https://modrinth.com/project/create-vampirism) `1.0`
+- [Create: Aeroworks](https://modrinth.com/project/create-aeroworks) `1.5.0+mc1.21.1`
+- [Create: Biotech](https://modrinth.com/project/create-biotech) `2.0.1`
+- [Create: Create O' Plenty (Create + Biomes O' Plenty Mod compat)](https://modrinth.com/project/createoplenty) `3.0`
+- [Create: Ender Transmission](https://modrinth.com/project/create-ender-transmission) `2.1.1-1.21.1`
+- [Create: LazyTick](https://modrinth.com/project/createlazytick) `1.21.1-2.7.36-6.0.10`
+- [Create: Loconautics](https://modrinth.com/project/loconautics) `0.1.4BETA`
+- [Create: Nowheel](https://modrinth.com/project/create-nowheel) `2.1.1+1.21.1neoforge`
+- [Create: Power Grid](https://modrinth.com/project/power-grid) `0.6.2`
+- [Curios API](https://modrinth.com/project/curios) `9.6.1+1.21.1`
+- [Cyclops Core](https://modrinth.com/project/cyclops-core) `1.21.1-1.30.2`
+- [Dashpanels](https://modrinth.com/project/dashpanels) `2.1+neoforge1.21.1`
+- [Delightful Creators](https://modrinth.com/project/delightful-creators) `1.2.1`
+- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.3.3-1.21.1`
+- [Distant Horizons SeedGen](https://modrinth.com/project/distant-horizons-seedgen) `0.9.1`
+- [e4mc](https://modrinth.com/project/e4mc) `6.2.3-neoforge`
+- [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
+- [Every Compat (Stone Zone)](https://modrinth.com/project/stone-zone) `1.21-2.11.23`
+- [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.64`
+- [EvilCraft](https://modrinth.com/project/evilcraft) `1.21.1-1.2.103`
+- [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
+- [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
+- [Geckolib](https://modrinth.com/project/geckolib) `4.9.6`
+- [GlitchCore](https://modrinth.com/project/glitchcore) `2.1.0.2`
+- [GraveStone Mod](https://modrinth.com/project/gravestone-mod) `neoforge-1.21.1-1.0.40`
+- [Guide-API VP](https://modrinth.com/project/guide-api) `1.21.1-2.3.0`
+- [Holy Vampirism](https://www.curseforge.com/projects/1815093) `holy_vampirism-1.0.0.jar`
+- [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.15+1.21.1-neoforge`
+- [Iris Shaders](https://modrinth.com/project/iris) `1.8.14-beta.1+1.21.1-neoforge`
+- [Iron's Lib](https://modrinth.com/project/irons-lib) `1.21.1-2.4.0`
+- [Iron's Spells 'n Spellbooks](https://modrinth.com/project/irons-spells-n-spellbooks) `1.21.1-3.16.4`
+- [Jade 🔍](https://modrinth.com/project/jade) `15.10.6+neoforge`
+- [Just Enough Items (JEI)](https://modrinth.com/project/jei) `19.76.1.484`
+- [Kotlin for Forge](https://modrinth.com/project/kotlin-for-forge) `5.13.0`
+- [Let it Walk!](https://www.curseforge.com/projects/1780503) `let_it_walk-1.0.0.jar`
+- [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
+- [MezzConfig](https://modrinth.com/project/mezzconfig) `0.7.1`
+- [Moonlight Lib](https://modrinth.com/project/moonlight) `1.21.1-3.9.5`
+- [Mouse Tweaks](https://modrinth.com/project/mouse-tweaks) `1.21-2.26.1-neoforge`
+- [Musket Mod](https://modrinth.com/project/musket-mod) `1.5.4`
+- [Neo Mantle](https://www.curseforge.com/projects/1809664) `NeoMantle-1.21.1-1.21.0-v1.28.jar`
+- [Neo Tinkers'](https://www.curseforge.com/projects/1809650) `NeoTinkers-1.21.1-3.12.1-v37.jar`
+- [New Look for Vampire Mobs](https://modrinth.com/project/new-look-for-vampire-mobs) `1.20.1`
+- [Noble Shaders](https://modrinth.com/project/noble) `1.9.9`
+- [Ok Zoomer - It's Zoom!](https://modrinth.com/project/ok-zoomer) `10.0.0-beta.13+neo`
+- [Photon Shaders](https://modrinth.com/project/photon-shader) `v1.4`
+- [Platform](https://modrinth.com/project/platform) `1.4.2`
+- [playerAnimator](https://modrinth.com/project/playeranimator) `2.0.4+1.21.1-forge`
+- [Ponderer Lib](https://modrinth.com/project/ponderer-lib) `0.1.2`
+- [Resourcify](https://modrinth.com/project/resourcify) `1.8.7`
+- [Rethinking Voxels](https://modrinth.com/project/rethinking-voxels) `r0.1-beta9`
+- [Ritchie's Projectile Library](https://modrinth.com/project/rpl) `2.1.2`
+- [Sable](https://modrinth.com/project/sable) `2.0.6+mc1.21.1`
+- [Shrimple](https://modrinth.com/project/shrimple) `v0.12`
+- [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`
+- [Solas Shader](https://modrinth.com/project/solas-shader) `3.9`
+- [Sophisticated Backpacks](https://modrinth.com/project/sophisticated-backpacks) `1.21.1-3.26.23.2263`
+- [Sophisticated Core](https://modrinth.com/project/sophisticated-core) `1.21.1-1.5.44.2506`
+- [Steam 'n' Rails Neoforge](https://modrinth.com/project/create-steam-n-rails-1.21.1) `0.3.0-beta.2+neoforge-mc1.21.1`
+- [TerraBlender](https://modrinth.com/project/terrablender) `4.1.0.8`
+- [Vampire's Delight](https://modrinth.com/project/vampires-delight) `0.1.12b`
+- [Vampires Need Umbrellas](https://modrinth.com/project/vampires-need-umbrellas) `1.21.1-1.0.3`
+- [Vampiric Ageing - A Vampirism Addon](https://www.curseforge.com/projects/906331) `Vampiric Ageing 1.21-1.4.21`
+- [Vampirism - Become a vampire!](https://www.curseforge.com/projects/233029) `Vampirism-1.21-1.10.13`
+- [Vampirism Custom Spawn](https://modrinth.com/project/vampirism-custom-spawn) `0.1`
+- [Vampirism Integrations](https://modrinth.com/project/vampirism-integrations) `1.21.1-1.10.2`
+- [Vampirism Iron's Spells Compatibility](https://modrinth.com/project/vampirism-irons-spells-compatibility) `1.21.1-0.0.10`
+- [Vampirism: Raids & Patrols — Rule the Battlefield!](https://www.curseforge.com/projects/1689951) `Vampirism: Raids & Patrols 0.7.0`
+- [Vanilla Backport](https://modrinth.com/project/vanillabackport) `1.2.2`
+- [Waystones](https://modrinth.com/project/waystones) `21.1.47+neoforge-1.21.1`
+- [Waystones: Sable (Create Aeronautics Addon)](https://modrinth.com/project/waystones-sable) `2.0.0-SNAPSHOT`
+- [Werewolves](https://modrinth.com/project/werewolves) `1.21-2.0.3.4`
+- [Xaero's Minimap](https://modrinth.com/project/xaeros-minimap) `neoforge-1.21.1-26.6.0`
+- [Xaero's Minimap & World Map - Waystones Compatibility](https://modrinth.com/project/xaeros-minimap-world-map-waystones-compatibility-forge) `2.1.0`
+- [Xaero's World Map](https://modrinth.com/project/xaeros-world-map) `neoforge-1.21.1-1.47.0`
+- [YetAnotherConfigLib (YACL)](https://modrinth.com/project/yacl) `3.8.2+1.21.1-neoforge`
+
+_Generated by packweave._

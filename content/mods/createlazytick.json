@@ -1,0 +1,34 @@
+{
+  "name": "Create: LazyTick",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Z0d7hFh4",
+      "slug": "createlazytick",
+      "versionId": "SKKe0Z1S",
+      "versionNumber": "1.21.1-2.7.36-6.0.10",
+      "filename": "CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Z0d7hFh4/versions/SKKe0Z1S/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar",
+      "sha1": "67ad3b5766c8965804cd2fcf5b3ee3fe1f1b537d",
+      "sha512": "951e496966c416f27a576d2fd642ce915fd31a3bd6ed8a8df08bc145e9f72db496cd3143d0db15e79d69083fed4c5629e5d1758307df64e022b5fe71161d255f",
+      "fileSize": 504211
+    },
+    "curseforge": {
+      "id": "1409401",
+      "slug": "create-lazytick",
+      "versionId": "10085140",
+      "versionNumber": "CLT_v2.7.36_for_Create_v6.0.10",
+      "filename": "CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10085/140/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar",
+      "sha1": "67ad3b5766c8965804cd2fcf5b3ee3fe1f1b537d",
+      "fileSize": 504211
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

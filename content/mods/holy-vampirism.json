@@ -1,0 +1,23 @@
+{
+  "name": "Holy Vampirism",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1815093",
+      "slug": "holy-vampirism",
+      "versionId": "9688718",
+      "versionNumber": "holy_vampirism-1.0.0.jar",
+      "filename": "holy_vampirism-1.0.0.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9688/718/holy_vampirism-1.0.0.jar",
+      "sha1": "b6c9c4fe4dbb059583adef32b19097d14ea0e79a",
+      "fileSize": 73713
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

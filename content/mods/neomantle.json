@@ -1,0 +1,25 @@
+{
+  "name": "Neo Mantle",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1809664",
+      "slug": "neomantle",
+      "versionId": "9645601",
+      "versionNumber": "NeoMantle-1.21.1-1.21.0-v1.28.jar",
+      "filename": "NeoMantle-1.21.1-1.21.0-v1.28.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9645/601/NeoMantle-1.21.1-1.21.0-v1.28.jar",
+      "sha1": "c6c389c1531c998a78c972fce44ba4065254f0f3",
+      "fileSize": 1672365
+    }
+  },
+  "dependents": [
+    "1809650"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

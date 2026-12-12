@@ -1,0 +1,34 @@
+{
+  "name": "Create: Aeroworks",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "P26k79kP",
+      "slug": "create-aeroworks",
+      "versionId": "6kk7ruR3",
+      "versionNumber": "1.5.0+mc1.21.1",
+      "filename": "aeroworks-1.5.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/P26k79kP/versions/6kk7ruR3/aeroworks-1.5.0.jar",
+      "sha1": "0dffcd74781e2f7d0495c4aad1165eb3473476ec",
+      "sha512": "d79435aaf9c8d8697d1cb5a95b2189ab00ac1387dcbcdc0fbd701a25a22678eba2107e55b8da47bf0089282280ee2b3ff36418d9d7bda744b210d5fa5f4ca697",
+      "fileSize": 790152
+    },
+    "curseforge": {
+      "id": "1522473",
+      "slug": "create-aeroworks",
+      "versionId": "8743051",
+      "versionNumber": "1.5.0+mc1.21.1",
+      "filename": "aeroworks-1.5.0.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8743/51/aeroworks-1.5.0.jar",
+      "sha1": "a14ff1c30f3c824b36ee6e2e711a47fd537a5c5f",
+      "fileSize": 790152
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

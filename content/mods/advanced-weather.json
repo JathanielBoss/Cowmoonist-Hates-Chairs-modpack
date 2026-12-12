@@ -1,0 +1,28 @@
+{
+  "name": "Advanced Weather",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "BU2Tm2Hq",
+      "slug": "advanced-weather",
+      "versionId": "gUazS9Ck",
+      "versionNumber": "0.1.4",
+      "filename": "advancedweather-0.1.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/BU2Tm2Hq/versions/gUazS9Ck/advancedweather-0.1.4.jar",
+      "sha1": "633aeba408b206c805582d3b6c8f91dcfe2f42a0",
+      "sha512": "b822ba828f705a54e38dc421b573e35282238c74bbc0d3c6334c7505fd2ea817d3b76e8aaab475fd2418382015e0ce271de045d9b9bc01c0ced8a5516217f8fd",
+      "fileSize": 7116392
+    },
+    "curseforge": {
+      "id": "1633256",
+      "slug": ""
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

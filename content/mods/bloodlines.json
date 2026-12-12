@@ -1,0 +1,23 @@
+{
+  "name": "Bloodlines - A Vampirism Addon",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1073052",
+      "slug": "bloodlines",
+      "versionId": "8639194",
+      "versionNumber": "Bloodlines 1.21-3.0.9",
+      "filename": "bloodlines-1.21-3.0.9.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8639/194/bloodlines-1.21-3.0.9.jar",
+      "sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "fileSize": 849399
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

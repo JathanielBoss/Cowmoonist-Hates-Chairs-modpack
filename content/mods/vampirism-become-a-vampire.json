@@ -1,0 +1,46 @@
+{
+  "name": "Vampirism - Become a vampire!",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "curseforge",
+  "sources": {
+    "modrinth": {
+      "id": "jVZ0F1wn",
+      "slug": "vampirism",
+      "versionId": "8KCSZKt6",
+      "versionNumber": "1.21-1.10.13",
+      "filename": "Vampirism-1.21-1.10.13.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jVZ0F1wn/versions/8KCSZKt6/Vampirism-1.21-1.10.13.jar",
+      "sha1": "97cf2aca57ace7eff257aa217f5b9ac2fcd4ca84",
+      "sha512": "99351576512c366934281fdccbf33f6b54d6f6afd23bab0a026940709087b00b120c50999da791d0047544dcee6d41caf6fe73c0f4ec99699a65318fe9ec9a20",
+      "fileSize": 12478474
+    },
+    "curseforge": {
+      "id": "233029",
+      "slug": "vampirism-become-a-vampire",
+      "versionId": "8814121",
+      "versionNumber": "Vampirism-1.21-1.10.13",
+      "filename": "Vampirism-1.21-1.10.13.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8814/121/Vampirism-1.21-1.10.13.jar",
+      "sha1": "349b6e4ea893c98a580775b1725399903e222228",
+      "fileSize": 12478474
+    }
+  },
+  "dependents": [
+    "1073052",
+    "1815093",
+    "3ElBohKg",
+    "906331",
+    "9Vo2deFq",
+    "Bs1twGo6",
+    "TrvqYCQD",
+    "ygTFuViO"
+  ],
+  "optionalDependents": [
+    "FaUysFni"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

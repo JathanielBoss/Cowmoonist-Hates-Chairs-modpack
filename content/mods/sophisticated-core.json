@@ -1,0 +1,30 @@
+{
+  "name": "Sophisticated Core",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "nmoqTijg",
+      "slug": "sophisticated-core",
+      "versionId": "rgBL8ySN",
+      "versionNumber": "1.21.1-1.5.44.2506",
+      "filename": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/nmoqTijg/versions/rgBL8ySN/sophisticatedcore-1.21.1-1.5.44.2506.jar",
+      "sha1": "b5a2a4dfa3f95502b1f83b627820b14e7a9a2108",
+      "sha512": "b2415242a697a1473bec056088d7c1f7a0f789961003bbea14d11c7775dcad0b7bedc54482b17da9943a8209514e65a16f64d15e0ac6dfc0820f13d0cbeec15d",
+      "fileSize": 1857409
+    },
+    "curseforge": {
+      "id": "618298",
+      "slug": "sophisticated-core"
+    }
+  },
+  "dependents": [
+    "TyCTlI4b"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

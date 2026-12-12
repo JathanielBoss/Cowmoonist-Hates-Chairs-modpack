@@ -1,0 +1,37 @@
+{
+  "name": "Every Compat (Stone Zone)",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "pinned": true,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "uYwn8IP5",
+      "slug": "stone-zone",
+      "versionId": "Z78XWAnP",
+      "versionNumber": "1.21-2.11.23",
+      "filename": "stonezone-1.21-2.11.23-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/uYwn8IP5/versions/Z78XWAnP/stonezone-1.21-2.11.23-neoforge.jar",
+      "sha1": "7367ee0bc2a77065610e7ce2a9aa21348e6b5d14",
+      "sha512": "6e28673e9251cc8c086ba88ccd3281d8aabf59ac7dd66871b09d9a46c51e05233ba377cf16efbdd5e05a48ed2e5e4c57bfc96926097c1dd04fc17ab0b523bdac",
+      "fileSize": 845506
+    },
+    "curseforge": {
+      "id": "1154622",
+      "slug": "stone-zone",
+      "versionId": "9747824",
+      "versionNumber": "stonezone-1.21-2.11.23-neoforge",
+      "filename": "stonezone-1.21-2.11.23-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9747/824/stonezone-1.21-2.11.23-neoforge.jar",
+      "sha1": "7367ee0bc2a77065610e7ce2a9aa21348e6b5d14",
+      "fileSize": 845506
+    }
+  },
+  "dependents": [],
+  "optionalDependents": [
+    "eiktJyw1"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

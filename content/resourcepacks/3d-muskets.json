@@ -1,0 +1,23 @@
+{
+  "name": "3D Muskets",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "CnHKbzuv",
+      "slug": "3d-muskets",
+      "versionId": "ybI8ZejG",
+      "versionNumber": "1.2-Backport",
+      "filename": "3D Muskets 1.2.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/CnHKbzuv/versions/ybI8ZejG/3D%20Muskets%201.2.zip",
+      "sha1": "f531d5c46c1ddcb94056840b34a1d927a1e74ff2",
+      "sha512": "00c317ae5273defe892d810d60a3b08534584eafcafe9773a08d22865474dc913fda23e4b961e0bfe0b635758c63e41f79117c57701cb467a0c0be463e675311",
+      "fileSize": 127146
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

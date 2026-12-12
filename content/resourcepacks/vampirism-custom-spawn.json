@@ -1,0 +1,23 @@
+{
+  "name": "Vampirism Custom Spawn",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Bs1twGo6",
+      "slug": "vampirism-custom-spawn",
+      "versionId": "OrdeTAKK",
+      "versionNumber": "0.1",
+      "filename": "Vampirism_custom spawn_eggs.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/Bs1twGo6/versions/OrdeTAKK/Vampirism_custom%20spawn_eggs.zip",
+      "sha1": "2ed194d33d973d4c561965666ea283e001608bac",
+      "sha512": "8e42ab6ef3b217925d5e6e7e222f719eb3d76a4cfb48b85d0844949bf08b43801f6c48ff7116404bf38d1fb35134d4da1267dc04137988ac1c432637bccd78dc",
+      "fileSize": 60243
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}
